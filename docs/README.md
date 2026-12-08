@@ -63,8 +63,8 @@ brew uninstall dotnet-sdk@9.0
 
 | Version              | Latest Release                 | Formula           |
 | -------------------- | -------------------------------|------------------ |
-| ⭐️ .NET 11           | `11.0.100`                     | `dotnet-sdk@11.0` |
-| ⭐️ .NET 10 (LTS)     | `10.0.404`                     | `dotnet-sdk@10.0` |
+| ⭐️ .NET 11           | `11.0.101`                     | `dotnet-sdk@11.0` |
+| ⭐️ .NET 10 (LTS)     | `10.0.405`                     | `dotnet-sdk@10.0` |
 | .NET 9               | `9.0.321`                      | `dotnet-sdk@9.0`  |
 | .NET 8 (LTS)         | `8.0.428`                      | `dotnet-sdk@8.0`  |
 | .NET 7               | `7.0.410`                      | `dotnet-sdk@7.0`  |
